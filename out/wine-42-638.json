@@ -1,0 +1,63 @@
+{
+  "challenge_id": "wine-42-638",
+  "version": 1,
+  "meta": {
+    "dataset": "winequality-combined",
+    "difficulty": "medium",
+    "seed": 42,
+    "attempt": 5,
+    "width_ratio": 0.06,
+    "max_hints": 6
+  },
+  "instance": {
+    "color": "red",
+    "features": {
+      "alcohol": 10.2,
+      "volatile acidity": 0.915,
+      "density": 0.9964,
+      "pH": 3.35,
+      "sulphates": 0.65,
+      "residual sugar": 2.2,
+      "citric acid": 0.12,
+      "chlorides": 0.143,
+      "fixed acidity": 7.7,
+      "total sulfur dioxide": 23.0
+    },
+    "shown_features": [
+      "color",
+      "alcohol",
+      "volatile acidity",
+      "density"
+    ]
+  },
+  "hints": [
+    {
+      "tier": 1,
+      "text": "Alcohol between 9.993 and 10.407"
+    },
+    {
+      "tier": 2,
+      "text": "Volatile acidity between 0.870 and 0.960"
+    },
+    {
+      "tier": 3,
+      "text": "Density between 0.995 and 0.998"
+    },
+    {
+      "tier": 4,
+      "text": "Ph between 3.311 and 3.389"
+    }
+  ],
+  "answer": {
+    "quality": 7
+  },
+  "validation": {
+    "uniqueness_check": true,
+    "candidates_after_each_tier": [
+      886,
+      8,
+      4,
+      1
+    ]
+  }
+}
